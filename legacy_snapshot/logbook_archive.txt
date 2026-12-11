@@ -3,7 +3,7 @@ LOGISTICS ROUTING ENGINE - SYSTEM LOGBOOK
 ================================================================================
 
 [TIMESTAMP: 2026-01-12T09:18:00]
-RESOURCE: Maya Chen (Test Coordinator)
+RESOURCE: Afif Hamo (Test Coordinator)
 MODULE: Driver Intelligence (Q1-E01)
 --------------------------------------------------------------------------------
 Acoustic cab-audio capturing hardware array is currently undergoing calibration 
@@ -23,7 +23,7 @@ Action Item: Maintain exact text payload inputs within the directory path; prese
 
 
 [TIMESTAMP: 2026-02-04T16:42:00]
-RESOURCE: Owen Bell (Prototype Developer)
+RESOURCE: Jobanjit Singh (Prototype Developer)
 MODULE: Session Management Layer (Q1-E02)
 --------------------------------------------------------------------------------
 The session state checkpointing branch continues to hold a pending database action 
@@ -44,7 +44,7 @@ from entirely new input instructions?
 
 
 [TIMESTAMP: 2026-05-19T11:06:00]
-RESOURCE: Samira Okafor (Scenario Analyst)
+RESOURCE: Arashdeep Singh (Scenario Analyst)
 MODULE: Dispatch Optimization Layer (Q2-E01)
 --------------------------------------------------------------------------------
 Isolating edge-case behaviors where a fleet equipment asset is marked unavailable simultaneously 
@@ -61,7 +61,7 @@ cross-validation against active field dispatcher telemetry logs.
 
 
 [TIMESTAMP: 2026-06-27T14:31:00]
-RESOURCE: Luca Pereira (QA Analyst)
+RESOURCE: Alhassan Mahdi (QA Analyst)
 MODULE: Data Ingestion Pipeline (Q2-E02)
 --------------------------------------------------------------------------------
 Identified three distinct typographical spelling variations referencing matching terminal destinations 
@@ -78,7 +78,7 @@ Follow-up SOW: Refactor the evaluation metrics dashboard to cleanly split source
 
 
 [TIMESTAMP: 2026-08-12T08:57:00]
-RESOURCE: Maya Chen (Test Coordinator)
+RESOURCE: Afif Hamo (Test Coordinator)
 MODULE: Fleet Intelligence Layer (Q3-E01)
 --------------------------------------------------------------------------------
 Chronological order and event sequence fusion matter here. If a targeted terminal arrival appointment window 
@@ -93,7 +93,7 @@ Traceability Requirement: Preserve both chronological variations of the scenario
 
 
 [TIMESTAMP: 2026-09-22T17:24:00]
-RESOURCE: Owen Bell (Prototype Developer)
+RESOURCE: Jobanjit Singh (Prototype Developer)
 MODULE: Geofence Analytics (Q3-E02)
 --------------------------------------------------------------------------------
 Automated geofence tracking triggered a false-positive detention alert on a customer yard scenario 
@@ -107,7 +107,7 @@ Status: This item will remain flagged as unresolved inside the tracker until an 
 
 
 [TIMESTAMP: 2026-10-06T10:13:00]
-RESOURCE: Samira Okafor (Scenario Analyst)
+RESOURCE: Arashdeep Singh (Scenario Analyst)
 MODULE: Autonomous Messaging (Q4-E01)
 --------------------------------------------------------------------------------
 The active estimated time of arrival (ETA) outbound client notification engine is executing too eagerly. 
@@ -124,7 +124,7 @@ Pending Block: Finalize automated schema validation rules and merge the updated 
 
 
 [TIMESTAMP: 2026-10-09T15:38:00]
-RESOURCE: Luca Pereira (QA Analyst)
+RESOURCE: Alhassan Mahdi (QA Analyst)
 MODULE: Idempotency Validation (Q4-E02)
 --------------------------------------------------------------------------------
 Out-of-order duplicate webhook retries are currently spawning duplicate transaction update records 
